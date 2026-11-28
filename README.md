@@ -1,3 +1,5 @@
+## see: https://vibe.hussainsabba.com/
+
 # Vibe & Publish with Claude
 
 **Workshop guide.** Follow it top to bottom, at your own pace. By the end, your business website will be live on the internet on your own domain.
